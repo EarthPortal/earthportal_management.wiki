@@ -2,7 +2,6 @@
 <summary><strong>Terms and Conditions</strong></summary>
   <ul>
     <li><a href="https://github.com/EarthPortal/earthportal_management/wiki/1--Terms-and-conditions#terms--conditions">Introduction</a></li>
-    <li><a href="https://github.com/EarthPortal/earthportal_management/wiki/1--Terms-and-conditions#terms--conditions">Terms & Conditions</a></li>
     <li><a href="https://github.com/EarthPortal/earthportal_management/wiki/1--Terms-and-conditions#access-rights">Access rights</a></li>
     <li><a href="https://github.com/EarthPortal/earthportal_management/wiki/1--Terms-and-conditions#purpose-and-functionalities">Purpose and Functionalities</a></li>
     <li><a href="https://github.com/EarthPortal/earthportal_management/wiki/1--Terms-and-conditions#discovery-consultation-search-viewing-or-downloading-of-sa-by-users">Discovery, consultation, search, viewing or downloading of SA by users</a></li>
