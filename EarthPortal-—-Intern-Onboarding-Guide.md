@@ -297,7 +297,7 @@ In development, there is a default admin key configured in `config.rb`.
 
 ### Interportal Federation
 
-EarthPortal can federate with other ontology portals (AgroPortal, BioPortal, etc.). When you search in EarthPortal, it can optionally query other portals and merge results. This is configured via the `interportal_hash` in config.
+EarthPortal can federate with other ontology portals (AgroPortal, EcoPortal, etc.). When you search in EarthPortal, it can optionally query other portals and merge results. This is configured via the `interportal_hash` in config.
 
 ---
 
