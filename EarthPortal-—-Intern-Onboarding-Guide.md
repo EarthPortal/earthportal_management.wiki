@@ -118,7 +118,7 @@ ncbo_ontology_recommender # Suggest relevant ontologies for a text
 
 ## 3. Repository Structure
 
-The project lives in `/Desktop/earthportal/` and contains multiple sub-repositories:
+The project contains multiple sub-repositories:
 
 ```
 earthportal/
@@ -128,9 +128,9 @@ earthportal/
 ├── ontologies_api_ruby_client/        # Ruby HTTP client for the API
 ├── ncbo_cron/                         # Background job daemon
 ├── earthportal_deployment/            # Capistrano deployment scripts
-├── earthportal_4store_to_virtuoso_migration/  # DB migration scripts (historical)
-├── earthportal_server_guide/          # Server operations documentation
-└── earthportal_stage/                 # Staging environment config
+.
+.
+.
 ```
 
 ### Most Important Repositories
